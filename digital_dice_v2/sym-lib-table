@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "EG1218")(type "KiCad")(uri "${KIPRJMOD}/ul_EG1218/KiCADv6/2024-04-12_02-57-13.kicad_sym")(options "")(descr ""))
+  (lib (name "B3F")(type "KiCad")(uri "${KIPRJMOD}/ul_B3F-1000/KiCADv6/2024-04-12_03-35-42.kicad_sym")(options "")(descr ""))
+)
